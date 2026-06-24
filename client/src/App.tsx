@@ -22,7 +22,7 @@ const App = () => {
       <Route path='/login' element={<Login />} />
       {/* Main pages - with Navbar/Footer */}
       <Route path='/' element={<AppLayout />} >
-      <Route index element={<Home />} />
+      <Route index element={<Home />} /> 
       <Route path='products' element={<Product />} />
       <Route path='products/:id' element={<ProductPage />} />
       <Route path='products/:id' element={<ProductPage />} />
